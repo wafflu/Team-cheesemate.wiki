@@ -23,6 +23,9 @@
 🐛 :bug: 버그 수정
 ♻️  :recycle: 코드 리팩토링
 🔥 :fire: 삭제(파일, 코드)
+
+[가끔 사용]
+🔖 :bookmark: 버전관리
 ```
 2. 영어컨벤션은 5개만 사용 (Feat, Add, Modify, Style, Delete)
    * Feat : 기능 추가 (브랜치 맨처음 커밋할때, 기능 추가할때)
